@@ -1,0 +1,2390 @@
+{
+  "name": "Cinematic Lighting & Mood Vault",
+  "repo": "https://github.com/emirkankirman2-arch/cinematic-lighting-vault",
+  "pages_url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/",
+  "itch_io_url": "https://emirkankirman2353.itch.io/cinematic-lighting-mood-vault",
+  "sister_vaults": [
+    "https://emirkankirman2-arch.github.io/gamedev-mechanics-vault/",
+    "https://emirkankirman2-arch.github.io/web-app-design-vault/"
+  ],
+  "stats": {
+    "raw_total": 2412,
+    "skipped_noise": 58,
+    "total_verified": 2354,
+    "total_categories": 8,
+    "video_studies": 2082,
+    "image_studies": 272,
+    "before_after_count": 1986,
+    "ue5_recipes": 2354,
+    "blender_recipes": 2354,
+    "remotion_recipes": 2354,
+    "spoken_plus_visual": 1966,
+    "silent_visual_only": 116,
+    "static_image": 272,
+    "public_showcase_count": 120
+  },
+  "categories": [
+    {
+      "key": "color_grading_lookdev",
+      "label": "Color Grading & Look-Dev",
+      "slug": "01_Color_Grading_Lookdev",
+      "count_in_db": 610,
+      "description": "Lift/Gamma/Gain transformations, film print emulation, S-Curve contrast & palette harmony",
+      "file_path": "categories/01_Color_Grading_Lookdev.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/01_Color_Grading_Lookdev",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/01_Color_Grading_Lookdev.md"
+    },
+    {
+      "key": "chiaroscuro_noir",
+      "label": "Chiaroscuro & Noir",
+      "slug": "02_Chiaroscuro_Noir",
+      "count_in_db": 561,
+      "description": "High-contrast key-to-fill ratios, negative fill, dramatic shadow carving & silhouette tension",
+      "file_path": "categories/02_Chiaroscuro_Noir.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/02_Chiaroscuro_Noir",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/02_Chiaroscuro_Noir.md"
+    },
+    {
+      "key": "blender_3d_lighting",
+      "label": "Blender 3D Lighting",
+      "slug": "03_Blender_3D_Lighting",
+      "count_in_db": 473,
+      "description": "Blender 4.x Cycles/Eevee, AgX color management, Nishita Sky & Principled Volume setups",
+      "file_path": "categories/03_Blender_3D_Lighting.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/03_Blender_3D_Lighting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/03_Blender_3D_Lighting.md"
+    },
+    {
+      "key": "cinematic_mood",
+      "label": "Cinematic Mood",
+      "slug": "04_Cinematic_Mood",
+      "count_in_db": 302,
+      "description": "Emotional atmosphere, viewer tension vs warmth, motivated lighting & visual storytelling",
+      "file_path": "categories/04_Cinematic_Mood.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/04_Cinematic_Mood",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/04_Cinematic_Mood.md"
+    },
+    {
+      "key": "natural_daylight_golden_hour",
+      "label": "Natural Daylight & Golden Hour",
+      "slug": "05_Natural_Daylight_Golden_Hour",
+      "count_in_db": 184,
+      "description": "Warm low-angle sunlight, blue-hour fill, atmospheric bounce & golden-hour color rolls",
+      "file_path": "categories/05_Natural_Daylight_Golden_Hour.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/05_Natural_Daylight_Golden_Hour",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/05_Natural_Daylight_Golden_Hour.md"
+    },
+    {
+      "key": "volumetric_atmosphere_fog",
+      "label": "Volumetric Atmosphere & Fog",
+      "slug": "06_Volumetric_Atmosphere_Fog",
+      "count_in_db": 141,
+      "description": "God rays, exponential height fog, anisotropy scattering, depth separation & haze layering",
+      "file_path": "categories/06_Volumetric_Atmosphere_Fog.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/06_Volumetric_Atmosphere_Fog",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/06_Volumetric_Atmosphere_Fog.md"
+    },
+    {
+      "key": "portrait_key_fill_rim",
+      "label": "Portrait Key / Fill / Rim",
+      "slug": "07_Portrait_Key_Fill_Rim",
+      "count_in_db": 73,
+      "description": "Three-point lighting, Rembrandt/loop setups, hair/rim separation & skin-tone protection",
+      "file_path": "categories/07_Portrait_Key_Fill_Rim.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/07_Portrait_Key_Fill_Rim",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/07_Portrait_Key_Fill_Rim.md"
+    },
+    {
+      "key": "neon_cyberpunk_practical",
+      "label": "Neon & Cyberpunk Practical",
+      "slug": "08_Neon_Cyberpunk_Practical",
+      "count_in_db": 10,
+      "description": "Practical neon signage, emissive reflections, cyan-magenta splits & night wet-surface bloom",
+      "file_path": "categories/08_Neon_Cyberpunk_Practical.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/categories/08_Neon_Cyberpunk_Practical",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/categories/08_Neon_Cyberpunk_Practical.md"
+    }
+  ],
+  "studies": [
+    {
+      "source_id": "My_SECRETS_to_Big_CINEMATIC_Video_Look_p2jtaeoJLC8",
+      "title": "Cinematic Color Grade: Seven Elements of Big Budget Film Look",
+      "slug": "My_SECRETS_to_Big_CINEMATIC_Cinematic_Color_Grade_Seven_Ele",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#103030",
+        "#505050",
+        "#101030"
+      ],
+      "file_path": "studies/My_SECRETS_to_Big_CINEMATIC_Cinematic_Color_Grade_Seven_Ele.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/My_SECRETS_to_Big_CINEMATIC_Cinematic_Color_Grade_Seven_Ele",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/My_SECRETS_to_Big_CINEMATIC_Cinematic_Color_Grade_Seven_Ele.md"
+    },
+    {
+      "source_id": "The_Simplest_Way_to_Perfect_Skin_Tones_A-PP68XgQng",
+      "title": "Perfect Skin Tones – DaVinci Resolve & Premiere Pro Color Grading Tutorial",
+      "slug": "The_Simplest_Way_to_Perfect_Perfect_Skin_Tones_DaVinci_Res",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#707070",
+        "#103030",
+        "#303030",
+        "#101030"
+      ],
+      "file_path": "studies/The_Simplest_Way_to_Perfect_Perfect_Skin_Tones_DaVinci_Res.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Simplest_Way_to_Perfect_Perfect_Skin_Tones_DaVinci_Res",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Simplest_Way_to_Perfect_Perfect_Skin_Tones_DaVinci_Res.md"
+    },
+    {
+      "source_id": "Color_Grading_-_Thinking_Photographically_Cus3KMijYT4",
+      "title": "Thinking Photographically - Color Grading Philosophy",
+      "slug": "Color_Grading_Thinking_Pho_Thinking_Photographically_Colo",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#301010",
+        "#101030",
+        "#503030",
+        "#B09070"
+      ],
+      "file_path": "studies/Color_Grading_Thinking_Pho_Thinking_Photographically_Colo.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Color_Grading_Thinking_Pho_Thinking_Photographically_Colo",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Color_Grading_Thinking_Pho_Thinking_Photographically_Colo.md"
+    },
+    {
+      "source_id": "NOW_It_s_Useable_WHY_cm86bl0Ddi4",
+      "title": "Darren Mostyn Color Grading Before/After Breakdown – Chiaroscuro Interview Suite",
+      "slug": "NOW_It_s_Useable_WHY_cm86bl0_Darren_Mostyn_Color_Grading_Befo",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#503030",
+        "#101030",
+        "#707070"
+      ],
+      "file_path": "studies/NOW_It_s_Useable_WHY_cm86bl0_Darren_Mostyn_Color_Grading_Befo.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/NOW_It_s_Useable_WHY_cm86bl0_Darren_Mostyn_Color_Grading_Befo",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/NOW_It_s_Useable_WHY_cm86bl0_Darren_Mostyn_Color_Grading_Befo.md"
+    },
+    {
+      "source_id": "This_Was_Filmed_During_the_Day_Turned_into_Night_in_Post_qkZdJGvurM8",
+      "title": "Day-for-Night Color Grading: Moonlight Simulation in Post",
+      "slug": "This_Was_Filmed_During_the_D_Day_for_Night_Color_Grading_Moo",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#101030",
+        "#503030",
+        "#301010"
+      ],
+      "file_path": "studies/This_Was_Filmed_During_the_D_Day_for_Night_Color_Grading_Moo.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/This_Was_Filmed_During_the_D_Day_for_Night_Color_Grading_Moo",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/This_Was_Filmed_During_the_D_Day_for_Night_Color_Grading_Moo.md"
+    },
+    {
+      "source_id": "How_I_Grade_this_Ad_-_MASTERCLASS_UK_Broadcast_PRO_Colorist_dxL7tclBlnY",
+      "title": "UK Broadcast Ad Masterclass – Chiaroscuro Color Grade & Lighting Deconstruction",
+      "slug": "How_I_Grade_this_Ad_MASTER_UK_Broadcast_Ad_Masterclass_Ch",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#101030",
+        "#301010",
+        "#303050"
+      ],
+      "file_path": "studies/How_I_Grade_this_Ad_MASTER_UK_Broadcast_Ad_Masterclass_Ch.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_I_Grade_this_Ad_MASTER_UK_Broadcast_Ad_Masterclass_Ch",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_I_Grade_this_Ad_MASTER_UK_Broadcast_Ad_Masterclass_Ch.md"
+    },
+    {
+      "source_id": "382__Walk_n_Talks_CxqHmwEAVaY",
+      "title": "Seerveld Color Mode Tanıtım Filmi – Editör Odaklı Renk İş Akışı",
+      "slug": "382_Walk_n_Talks_CxqHmwEAVa_Seerveld_Color_Mode_Tan_t_m_Film",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#F0F0F0",
+        "#303030",
+        "#505050",
+        "#301010"
+      ],
+      "file_path": "studies/382_Walk_n_Talks_CxqHmwEAVa_Seerveld_Color_Mode_Tan_t_m_Film.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/382_Walk_n_Talks_CxqHmwEAVa_Seerveld_Color_Mode_Tan_t_m_Film",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/382_Walk_n_Talks_CxqHmwEAVa_Seerveld_Color_Mode_Tan_t_m_Film.md"
+    },
+    {
+      "source_id": "Beginners_Guide_to_Resolve_FAIRLIGHT_Audio_-_introducing_a_course_by_Jason_Yadl__58KtrJwtbs",
+      "title": "DaVinci Resolve Fairlight Kurs Tanıtım Sahnesi – Stüdyo Chiaroscuro Işıklandırma",
+      "slug": "Beginners_Guide_to_Resolve_F_DaVinci_Resolve_Fairlight_Kurs_T",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#909090",
+        "#F0F0F0",
+        "#101030"
+      ],
+      "file_path": "studies/Beginners_Guide_to_Resolve_F_DaVinci_Resolve_Fairlight_Kurs_T.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Beginners_Guide_to_Resolve_F_DaVinci_Resolve_Fairlight_Kurs_T",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Beginners_Guide_to_Resolve_F_DaVinci_Resolve_Fairlight_Kurs_T.md"
+    },
+    {
+      "source_id": "Blender_2_8_Impossible_triangle_illusion_tutorial__uZZzrhC5bc",
+      "title": "Blender 4.x Penrose Üçgeni – Karanlık Stüdyo Işıklandırma ve Chiaroscuro Look-Dev",
+      "slug": "Blender_2_8_Impossible_trian_Blender_4_x_Penrose_geni_Kar",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#707050",
+        "#B0B0B0"
+      ],
+      "file_path": "studies/Blender_2_8_Impossible_trian_Blender_4_x_Penrose_geni_Kar.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_2_8_Impossible_trian_Blender_4_x_Penrose_geni_Kar",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_2_8_Impossible_trian_Blender_4_x_Penrose_geni_Kar.md"
+    },
+    {
+      "source_id": "Building_Looks_Part_1_RnSQq3OCNjY",
+      "title": "DaVinci Resolve Contrast Curve Foundation – Black Point, Knee, Shoulder, White Point Look-Dev",
+      "slug": "Building_Looks_Part_1_RnSQq3_DaVinci_Resolve_Contrast_Curve_F",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#101030",
+        "#303030",
+        "#503030",
+        "#301010"
+      ],
+      "file_path": "studies/Building_Looks_Part_1_RnSQq3_DaVinci_Resolve_Contrast_Curve_F.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Building_Looks_Part_1_RnSQq3_DaVinci_Resolve_Contrast_Curve_F",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Building_Looks_Part_1_RnSQq3_DaVinci_Resolve_Contrast_Curve_F.md"
+    },
+    {
+      "source_id": "Colour_Harmony_-_10_Minutes_To_Better_Painting_-_Episode_5_4LhcNbFMkTw",
+      "title": "Colour Harmony - 10 Minutes To Better Painting - Episode 5",
+      "slug": "Colour_Harmony_10_Minutes_Colour_Harmony_10_Minutes_To_B",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#707070",
+        "#907070",
+        "#909090"
+      ],
+      "file_path": "studies/Colour_Harmony_10_Minutes_Colour_Harmony_10_Minutes_To_B.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Colour_Harmony_10_Minutes_Colour_Harmony_10_Minutes_To_B",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Colour_Harmony_10_Minutes_Colour_Harmony_10_Minutes_To_B.md"
+    },
+    {
+      "source_id": "Creating_an_Arctic_Environment_in_Unreal_Engine_5_dVwFrmOvXG4",
+      "title": "Arctic Inukshuk Chiaroscuro Lighting & Color Grade",
+      "slug": "Creating_an_Arctic_Environme_Arctic_Inukshuk_Chiaroscuro_Ligh",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#707070",
+        "#101030"
+      ],
+      "file_path": "studies/Creating_an_Arctic_Environme_Arctic_Inukshuk_Chiaroscuro_Ligh.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Creating_an_Arctic_Environme_Arctic_Inukshuk_Chiaroscuro_Ligh",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Creating_an_Arctic_Environme_Arctic_Inukshuk_Chiaroscuro_Ligh.md"
+    },
+    {
+      "source_id": "DaVinci_Resolve_17_one_week_later_Hidden_Gems_pzYKok_e7vY",
+      "title": "DaVinci Resolve 17 Hidden Gems – One Week Later: Chiaroscuro Grading Breakdown",
+      "slug": "DaVinci_Resolve_17_one_week_DaVinci_Resolve_17_Hidden_Gems",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#707070",
+        "#909090"
+      ],
+      "file_path": "studies/DaVinci_Resolve_17_one_week_DaVinci_Resolve_17_Hidden_Gems.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/DaVinci_Resolve_17_one_week_DaVinci_Resolve_17_Hidden_Gems",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/DaVinci_Resolve_17_one_week_DaVinci_Resolve_17_Hidden_Gems.md"
+    },
+    {
+      "source_id": "DaVinci_Resolve_iPAD_QUICK_TOUR_Shorts_-RtpP_dG0B0",
+      "title": "DaVinci Resolve iPad Quick Tour – Dark UI Chiaroscuro Lighting",
+      "slug": "DaVinci_Resolve_iPAD_QUICK_T_DaVinci_Resolve_iPad_Quick_Tour",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505070",
+        "#101030",
+        "#303030",
+        "#505050"
+      ],
+      "file_path": "studies/DaVinci_Resolve_iPAD_QUICK_T_DaVinci_Resolve_iPad_Quick_Tour.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/DaVinci_Resolve_iPAD_QUICK_T_DaVinci_Resolve_iPad_Quick_Tour",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/DaVinci_Resolve_iPAD_QUICK_T_DaVinci_Resolve_iPad_Quick_Tour.md"
+    },
+    {
+      "source_id": "Grade_School_-_Pro_Colorist_Q_A_JxWiT5lv6Fw",
+      "title": "Grade School Pro Colorist Q&A – DaVinci Resolve Fusion Look-Dev Işıklandırma ve Renk Analizi",
+      "slug": "Grade_School_Pro_Colorist_Grade_School_Pro_Colorist_Q_A",
+      "category": "color_grading_lookdev",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#503030",
+        "#101010",
+        "#505030",
+        "#303010"
+      ],
+      "file_path": "studies/Grade_School_Pro_Colorist_Grade_School_Pro_Colorist_Q_A.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Grade_School_Pro_Colorist_Grade_School_Pro_Colorist_Q_A",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Grade_School_Pro_Colorist_Grade_School_Pro_Colorist_Q_A.md"
+    },
+    {
+      "source_id": "Cinematography_Breakdown_-_Angle_Is_Everything_gYnVBd_hhjU",
+      "title": "Angle Is Everything - Chiaroscuro Bar & Studio Lighting Breakdown",
+      "slug": "Cinematography_Breakdown_A_Angle_Is_Everything_Chiaroscur",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505050",
+        "#301010",
+        "#303030",
+        "#305050"
+      ],
+      "file_path": "studies/Cinematography_Breakdown_A_Angle_Is_Everything_Chiaroscur.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Cinematography_Breakdown_A_Angle_Is_Everything_Chiaroscur",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Cinematography_Breakdown_A_Angle_Is_Everything_Chiaroscur.md"
+    },
+    {
+      "source_id": "Angle_is_Everything_-_A_Cinematographer_s_Perspective_CLZsRyKP78k",
+      "title": "Anamorphic Window Lighting – Classroom Interior Chiaroscuro Breakdown",
+      "slug": "Angle_is_Everything_A_Cine_Anamorphic_Window_Lighting_Cla",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#305050",
+        "#303010"
+      ],
+      "file_path": "studies/Angle_is_Everything_A_Cine_Anamorphic_Window_Lighting_Cla.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Angle_is_Everything_A_Cine_Anamorphic_Window_Lighting_Cla",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Angle_is_Everything_A_Cine_Anamorphic_Window_Lighting_Cla.md"
+    },
+    {
+      "source_id": "ab1f0c114867e13898ed0eddb1006a4e",
+      "title": "Ancient Snow-Covered Ruins – Chiaroscuro Landscape",
+      "slug": "ab1f0c114867e13898ed0eddb100_Ancient_Snow_Covered_Ruins_Chi",
+      "category": "chiaroscuro_noir",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#B0D0D0",
+        "#90B0D0",
+        "#90B0B0",
+        "#305070"
+      ],
+      "file_path": "studies/ab1f0c114867e13898ed0eddb100_Ancient_Snow_Covered_Ruins_Chi.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/ab1f0c114867e13898ed0eddb100_Ancient_Snow_Covered_Ruins_Chi",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/ab1f0c114867e13898ed0eddb100_Ancient_Snow_Covered_Ruins_Chi.md"
+    },
+    {
+      "source_id": "The_ONE_Lighting_Setup_to_RULE_Them_All_phoXujgFLQ4",
+      "title": "Desert Chiaroscuro: Golden Hour Silhouette Lighting Setup",
+      "slug": "The_ONE_Lighting_Setup_to_RU_Desert_Chiaroscuro_Golden_Hour",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#D09030",
+        "#F0F0F0",
+        "#D07030",
+        "#D0D0B0"
+      ],
+      "file_path": "studies/The_ONE_Lighting_Setup_to_RU_Desert_Chiaroscuro_Golden_Hour.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_ONE_Lighting_Setup_to_RU_Desert_Chiaroscuro_Golden_Hour",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_ONE_Lighting_Setup_to_RU_Desert_Chiaroscuro_Golden_Hour.md"
+    },
+    {
+      "source_id": "Blackmagic_Pyxis_6K_-_HANDS_On_-_Commercial_Breakdown_2_W_dsd-DDus4",
+      "title": "Blackmagic Pyxis 6K Commercial Breakdown – Chiaroscuro Interior Lighting & Grade",
+      "slug": "Blackmagic_Pyxis_6K_HANDS_Blackmagic_Pyxis_6K_Commercial_B",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#301010",
+        "#303010"
+      ],
+      "file_path": "studies/Blackmagic_Pyxis_6K_HANDS_Blackmagic_Pyxis_6K_Commercial_B.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blackmagic_Pyxis_6K_HANDS_Blackmagic_Pyxis_6K_Commercial_B",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blackmagic_Pyxis_6K_HANDS_Blackmagic_Pyxis_6K_Commercial_B.md"
+    },
+    {
+      "source_id": "55b0ee3deb80ae9f35493ff8ade72fd5",
+      "title": "Kaya Mezarları ve Arkaik Monolitler – Altın Saat Chiaroscuro",
+      "slug": "55b0ee3deb80ae9f35493ff8ade7_Kaya_Mezarlar_ve_Arkaik_Monolit",
+      "category": "chiaroscuro_noir",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#B0B0D0",
+        "#301010",
+        "#503030",
+        "#B07050",
+        "#D09070"
+      ],
+      "file_path": "studies/55b0ee3deb80ae9f35493ff8ade7_Kaya_Mezarlar_ve_Arkaik_Monolit.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/55b0ee3deb80ae9f35493ff8ade7_Kaya_Mezarlar_ve_Arkaik_Monolit",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/55b0ee3deb80ae9f35493ff8ade7_Kaya_Mezarlar_ve_Arkaik_Monolit.md"
+    },
+    {
+      "source_id": "How_to_Light_and_Expose_for_Darkness_AVGx-LCvSFE",
+      "title": "Darkness Exposure: Chiaroscuro Key-Light Study",
+      "slug": "How_to_Light_and_Expose_for_Darkness_Exposure_Chiaroscuro_K",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#503030",
+        "#505050",
+        "#303010"
+      ],
+      "file_path": "studies/How_to_Light_and_Expose_for_Darkness_Exposure_Chiaroscuro_K.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_Light_and_Expose_for_Darkness_Exposure_Chiaroscuro_K",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_Light_and_Expose_for_Darkness_Exposure_Chiaroscuro_K.md"
+    },
+    {
+      "source_id": "8fa85601eb7fe3d5f70a1be90f63ecf9",
+      "title": "Kaya Delik Altındaki Altın Saat: Chiaroscuro Doğa Manzarası",
+      "slug": "8fa85601eb7fe3d5f70a1be90f63_Kaya_Delik_Alt_ndaki_Alt_n_Saat",
+      "category": "chiaroscuro_noir",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#703030",
+        "#709090",
+        "#F0F0D0",
+        "#703010",
+        "#F0D0B0"
+      ],
+      "file_path": "studies/8fa85601eb7fe3d5f70a1be90f63_Kaya_Delik_Alt_ndaki_Alt_n_Saat.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/8fa85601eb7fe3d5f70a1be90f63_Kaya_Delik_Alt_ndaki_Alt_n_Saat",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/8fa85601eb7fe3d5f70a1be90f63_Kaya_Delik_Alt_ndaki_Alt_n_Saat.md"
+    },
+    {
+      "source_id": "The_Power_Of_Shapes_ol2uPUJhDQw",
+      "title": "The Power Of Shapes - Chiaroscuro Shape Study & Watercolor Transition",
+      "slug": "The_Power_Of_Shapes_ol2uPUJh_The_Power_Of_Shapes_Chiaroscur",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#909090",
+        "#3090D0",
+        "#D0D0D0",
+        "#B0D0D0"
+      ],
+      "file_path": "studies/The_Power_Of_Shapes_ol2uPUJh_The_Power_Of_Shapes_Chiaroscur.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Power_Of_Shapes_ol2uPUJh_The_Power_Of_Shapes_Chiaroscur",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Power_Of_Shapes_ol2uPUJh_The_Power_Of_Shapes_Chiaroscur.md"
+    },
+    {
+      "source_id": "d5e5e2bb679621223d4c2da34439fefa",
+      "title": "Ancient Stone Archway – Moonlit Chiaroscuro Passage",
+      "slug": "d5e5e2bb679621223d4c2da34439_Ancient_Stone_Archway_Moonlit",
+      "category": "chiaroscuro_noir",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303050",
+        "#305050",
+        "#305070",
+        "#505070",
+        "#303030"
+      ],
+      "file_path": "studies/d5e5e2bb679621223d4c2da34439_Ancient_Stone_Archway_Moonlit.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/d5e5e2bb679621223d4c2da34439_Ancient_Stone_Archway_Moonlit",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/d5e5e2bb679621223d4c2da34439_Ancient_Stone_Archway_Moonlit.md"
+    },
+    {
+      "source_id": "A_Monster_Car_Spot_-_Cinematography_Breakdown_zpWiTHZZT4M",
+      "title": "Audi Monster Car Spot – Chiaroscuro Cinematography Breakdown",
+      "slug": "A_Monster_Car_Spot_Cinemat_Audi_Monster_Car_Spot_Chiarosc",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#301010",
+        "#303030",
+        "#303010",
+        "#503030"
+      ],
+      "file_path": "studies/A_Monster_Car_Spot_Cinemat_Audi_Monster_Car_Spot_Chiarosc.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/A_Monster_Car_Spot_Cinemat_Audi_Monster_Car_Spot_Chiarosc",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/A_Monster_Car_Spot_Cinemat_Audi_Monster_Car_Spot_Chiarosc.md"
+    },
+    {
+      "source_id": "A_More_Refined_Approach_To_Art_Feedback_RDa1U1lv_SI",
+      "title": "A More Refined Approach To Art Feedback - Chiaroscuro Studio Mood",
+      "slug": "A_More_Refined_Approach_To_A_A_More_Refined_Approach_To_Art_F",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#503030",
+        "#301010",
+        "#303030",
+        "#703030"
+      ],
+      "file_path": "studies/A_More_Refined_Approach_To_A_A_More_Refined_Approach_To_Art_F.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/A_More_Refined_Approach_To_A_A_More_Refined_Approach_To_Art_F",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/A_More_Refined_Approach_To_A_A_More_Refined_Approach_To_Art_F.md"
+    },
+    {
+      "source_id": "Cinematography_Breakdown_-_To_Haze_to_Work_No_More_cWunXcMp7cE",
+      "title": "To Haze to Work No More – Workshop Chiaroscuro Breakdown",
+      "slug": "Cinematography_Breakdown_T_To_Haze_to_Work_No_More_Worksh",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#103030",
+        "#101030"
+      ],
+      "file_path": "studies/Cinematography_Breakdown_T_To_Haze_to_Work_No_More_Worksh.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Cinematography_Breakdown_T_To_Haze_to_Work_No_More_Worksh",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Cinematography_Breakdown_T_To_Haze_to_Work_No_More_Worksh.md"
+    },
+    {
+      "source_id": "Cinematography_Technique_-_Looking_for_Easy_Wins_Part_3_-Q9zUTlH7O8",
+      "title": "Chiaroscuro Living Room – Before/After Grade & Lighting Breakdown",
+      "slug": "Cinematography_Technique_L_Chiaroscuro_Living_Room_Before",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#301010",
+        "#303010"
+      ],
+      "file_path": "studies/Cinematography_Technique_L_Chiaroscuro_Living_Room_Before.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Cinematography_Technique_L_Chiaroscuro_Living_Room_Before",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Cinematography_Technique_L_Chiaroscuro_Living_Room_Before.md"
+    },
+    {
+      "source_id": "Commercial_Breakdown_-_The_Living_Room_of_Darkness_WUgYNlqmWLU",
+      "title": "The Living Room of Darkness - Chiaroscuro Breakdown",
+      "slug": "Commercial_Breakdown_The_L_The_Living_Room_of_Darkness_Ch",
+      "category": "chiaroscuro_noir",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#303010",
+        "#301010"
+      ],
+      "file_path": "studies/Commercial_Breakdown_The_L_The_Living_Room_of_Darkness_Ch.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Commercial_Breakdown_The_L_The_Living_Room_of_Darkness_Ch",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Commercial_Breakdown_The_L_The_Living_Room_of_Darkness_Ch.md"
+    },
+    {
+      "source_id": "How_To_Setup_and_Manage_Your_Lights_FAST_with_Environment_Light_Mixer_NEW_in_Un_EFE0i85ifmA",
+      "title": "Unreal Engine Environment Light Mixer – Hızlı Işık Yönetimi ve Sahne Tonlaması",
+      "slug": "How_To_Setup_and_Manage_Your_Unreal_Engine_Environment_Light",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#707070",
+        "#909090"
+      ],
+      "file_path": "studies/How_To_Setup_and_Manage_Your_Unreal_Engine_Environment_Light.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_To_Setup_and_Manage_Your_Unreal_Engine_Environment_Light",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_To_Setup_and_Manage_Your_Unreal_Engine_Environment_Light.md"
+    },
+    {
+      "source_id": "Is_Learning_Blender_WORTH_IT_9dERxbCka98",
+      "title": "Blender Öğrenme Değerlendirmesi - Chiaroscuro Stüdyo Işıklandırma ve Renk Geçişi",
+      "slug": "Is_Learning_Blender_WORTH_IT_Blender_renme_De_erlendirmesi",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#101030",
+        "#705030",
+        "#F0F0F0",
+        "#501010"
+      ],
+      "file_path": "studies/Is_Learning_Blender_WORTH_IT_Blender_renme_De_erlendirmesi.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Is_Learning_Blender_WORTH_IT_Blender_renme_De_erlendirmesi",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Is_Learning_Blender_WORTH_IT_Blender_renme_De_erlendirmesi.md"
+    },
+    {
+      "source_id": "The_Simplest_Trick_for_Great_Lighting_Bounce_Boards_Explained_6sDnXbuLuXc",
+      "title": "Bounce Board Işık Yansıtıcısı ile Düşük Bütçeli Sinematik Aydınlatma",
+      "slug": "The_Simplest_Trick_for_Great_Bounce_Board_I_k_Yans_t_c_s_il",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#D01070",
+        "#303030",
+        "#305030",
+        "#505030"
+      ],
+      "file_path": "studies/The_Simplest_Trick_for_Great_Bounce_Board_I_k_Yans_t_c_s_il.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Simplest_Trick_for_Great_Bounce_Board_I_k_Yans_t_c_s_il",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Simplest_Trick_for_Great_Bounce_Board_I_k_Yans_t_c_s_il.md"
+    },
+    {
+      "source_id": "Blender_Art_Critique_10_X4MyPj2rPYk",
+      "title": "Blender 4.x Lighting Critique Compilation — Chiaroscuro & Warm Golden-Hour Study",
+      "slug": "Blender_Art_Critique_10_X4My_Blender_4_x_Lighting_Critique_Co",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#505050",
+        "#101010",
+        "#303030",
+        "#909090",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/Blender_Art_Critique_10_X4My_Blender_4_x_Lighting_Critique_Co.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_Art_Critique_10_X4My_Blender_4_x_Lighting_Critique_Co",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_Art_Critique_10_X4My_Blender_4_x_Lighting_Critique_Co.md"
+    },
+    {
+      "source_id": "give_me_27_minutes_and_i_ll_make_your_3D_models_look_10x_better_9S9usgCUxZc",
+      "title": "Blender 4.x 3D Model Işıklandırma ve Render Kalitesi Dönüşümü",
+      "slug": "give_me_27_minutes_and_i_ll_Blender_4_x_3D_Model_I_kland_rm",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#101010",
+        "#303030",
+        "#505050",
+        "#707070"
+      ],
+      "file_path": "studies/give_me_27_minutes_and_i_ll_Blender_4_x_3D_Model_I_kland_rm.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/give_me_27_minutes_and_i_ll_Blender_4_x_3D_Model_I_kland_rm",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/give_me_27_minutes_and_i_ll_Blender_4_x_3D_Model_I_kland_rm.md"
+    },
+    {
+      "source_id": "super_cool_text_1lq3yLxoPiA",
+      "title": "CG Matter Super Cool Text – Blender Neon Text Lighting & Grade",
+      "slug": "super_cool_text_1lq3yLxoPiA_CG_Matter_Super_Cool_Text_Blen",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#101010",
+        "#D0D0D0",
+        "#B09090",
+        "#907070"
+      ],
+      "file_path": "studies/super_cool_text_1lq3yLxoPiA_CG_Matter_Super_Cool_Text_Blen.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/super_cool_text_1lq3yLxoPiA_CG_Matter_Super_Cool_Text_Blen",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/super_cool_text_1lq3yLxoPiA_CG_Matter_Super_Cool_Text_Blen.md"
+    },
+    {
+      "source_id": "2D_Artists_-_you_have_a_3D_SECRET_WEAPON_in_Blender_qvwUP5yjejs",
+      "title": "Blender 4.x Chiaroscuro 3D Workshop: Dark Fantasy Monument Lighting & Grade",
+      "slug": "2D_Artists_you_have_a_3D_S_Blender_4_x_Chiaroscuro_3D_Works",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#D0D0D0",
+        "#909090"
+      ],
+      "file_path": "studies/2D_Artists_you_have_a_3D_S_Blender_4_x_Chiaroscuro_3D_Works.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/2D_Artists_you_have_a_3D_S_Blender_4_x_Chiaroscuro_3D_Works",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/2D_Artists_you_have_a_3D_S_Blender_4_x_Chiaroscuro_3D_Works.md"
+    },
+    {
+      "source_id": "Blender_2_8_How_to_rotate_an_hdri_environment_background_fqd4mc42sZQ",
+      "title": "Blender HDRI Çevre Işığı Döndürme ve Refleksiyon Analizi",
+      "slug": "Blender_2_8_How_to_rotate_an_Blender_HDRI_evre_I_D_nd_rm",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505050",
+        "#707070",
+        "#101010",
+        "#909090"
+      ],
+      "file_path": "studies/Blender_2_8_How_to_rotate_an_Blender_HDRI_evre_I_D_nd_rm.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_2_8_How_to_rotate_an_Blender_HDRI_evre_I_D_nd_rm",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_2_8_How_to_rotate_an_Blender_HDRI_evre_I_D_nd_rm.md"
+    },
+    {
+      "source_id": "Blender_2_8_Mario_brick_block_tutorial_GEioWKA80jM",
+      "title": "Blender Mario Brick Block Tutorial - Stylized Game Asset Lighting & Material Look-Dev",
+      "slug": "Blender_2_8_Mario_brick_bloc_Blender_Mario_Brick_Block_Tutori",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#F0F0F0",
+        "#505050",
+        "#B0B0B0",
+        "#101010"
+      ],
+      "file_path": "studies/Blender_2_8_Mario_brick_bloc_Blender_Mario_Brick_Block_Tutori.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_2_8_Mario_brick_bloc_Blender_Mario_Brick_Block_Tutori",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_2_8_Mario_brick_bloc_Blender_Mario_Brick_Block_Tutori.md"
+    },
+    {
+      "source_id": "Blender_Hard_Surface_TUTORIAL_-_Easy_Modeling_Design_ICqvizv3mbc",
+      "title": "Blender Hard Surface Ürün Renderi – Chiaroscuro Studio Işıklandırma",
+      "slug": "Blender_Hard_Surface_TUTORIA_Blender_Hard_Surface_r_n_Render",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#707070"
+      ],
+      "file_path": "studies/Blender_Hard_Surface_TUTORIA_Blender_Hard_Surface_r_n_Render.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_Hard_Surface_TUTORIA_Blender_Hard_Surface_r_n_Render",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_Hard_Surface_TUTORIA_Blender_Hard_Surface_r_n_Render.md"
+    },
+    {
+      "source_id": "Blender_Shader_Nodes_For_Beginners_-_Values_and_Math_Tutorial_IlR27ymEUgw",
+      "title": "Blender Shader Nodes Values & Math Tutorial – Chiaroscuro Shader UI Lighting Study",
+      "slug": "Blender_Shader_Nodes_For_Beg_Blender_Shader_Nodes_Values_Ma",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#909090",
+        "#505050",
+        "#101010",
+        "#F0F0F0"
+      ],
+      "file_path": "studies/Blender_Shader_Nodes_For_Beg_Blender_Shader_Nodes_Values_Ma.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_Shader_Nodes_For_Beg_Blender_Shader_Nodes_Values_Ma",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_Shader_Nodes_For_Beg_Blender_Shader_Nodes_Values_Ma.md"
+    },
+    {
+      "source_id": "Blender_Shader_Nodes_Training_1_2_-_Setup_and_UI_xERVM6Q94Ng",
+      "title": "Blender 4.x Shader Nodes Setup & UI - Neutral Studio Lighting Look-Dev",
+      "slug": "Blender_Shader_Nodes_Trainin_Blender_4_x_Shader_Nodes_Setup",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#909090",
+        "#505050",
+        "#103030"
+      ],
+      "file_path": "studies/Blender_Shader_Nodes_Trainin_Blender_4_x_Shader_Nodes_Setup.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_Shader_Nodes_Trainin_Blender_4_x_Shader_Nodes_Setup",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_Shader_Nodes_Trainin_Blender_4_x_Shader_Nodes_Setup.md"
+    },
+    {
+      "source_id": "Blender_Shader_Nodes_Training_1_4_-_Navigation_and_Selection_SfWcQkp6AFY",
+      "title": "Blender Shader Nodes Navigation & Selection – Neutral Studio Lighting Study",
+      "slug": "Blender_Shader_Nodes_Trainin_Blender_Shader_Nodes_Navigation",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#909090",
+        "#505050",
+        "#707070"
+      ],
+      "file_path": "studies/Blender_Shader_Nodes_Trainin_Blender_Shader_Nodes_Navigation.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Blender_Shader_Nodes_Trainin_Blender_Shader_Nodes_Navigation",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Blender_Shader_Nodes_Trainin_Blender_Shader_Nodes_Navigation.md"
+    },
+    {
+      "source_id": "Create_An_Advanced_Cloning_Effect_Fast_Blender_Tutorial_xCpCP6t3SyY",
+      "title": "Blender Klonlama Efekti Tutorial Sahnesi - Karanlık Odada Işıklandırma ve Renk Analizi",
+      "slug": "Create_An_Advanced_Cloning_E_Blender_Klonlama_Efekti_Tutorial",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#707070",
+        "#F01010"
+      ],
+      "file_path": "studies/Create_An_Advanced_Cloning_E_Blender_Klonlama_Efekti_Tutorial.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Create_An_Advanced_Cloning_E_Blender_Klonlama_Efekti_Tutorial",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Create_An_Advanced_Cloning_E_Blender_Klonlama_Efekti_Tutorial.md"
+    },
+    {
+      "source_id": "Create_Tiny_Planets_Fast_Blender_Tutorial_zMnhYIxq0xM",
+      "title": "Tiny Planets Blender Tutorial – Chiaroscuro Intro Montage",
+      "slug": "Create_Tiny_Planets_Fast_Ble_Tiny_Planets_Blender_Tutorial",
+      "category": "blender_3d_lighting",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#F0F0F0",
+        "#303030",
+        "#909090",
+        "#707070"
+      ],
+      "file_path": "studies/Create_Tiny_Planets_Fast_Ble_Tiny_Planets_Blender_Tutorial.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Create_Tiny_Planets_Fast_Ble_Tiny_Planets_Blender_Tutorial",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Create_Tiny_Planets_Fast_Ble_Tiny_Planets_Blender_Tutorial.md"
+    },
+    {
+      "source_id": "373__Lighting_Walkthrough_with_DP_Norman_Bonney_fzsPXE7wiw8",
+      "title": "Norman Bonney Meet the Gaffer – Interview Key Light & Mixed Practical Walkthrough",
+      "slug": "373_Lighting_Walkthrough_wi_Norman_Bonney_Meet_the_Gaffer",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#909090",
+        "#707070"
+      ],
+      "file_path": "studies/373_Lighting_Walkthrough_wi_Norman_Bonney_Meet_the_Gaffer.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/373_Lighting_Walkthrough_wi_Norman_Bonney_Meet_the_Gaffer",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/373_Lighting_Walkthrough_wi_Norman_Bonney_Meet_the_Gaffer.md"
+    },
+    {
+      "source_id": "Balance_is_Key_-_A_Cinematography_Breakdown_xZGl0w4dkIg",
+      "title": "Balance is Key - Cinematography Breakdown: Super Bowl Hard Seltzer Commercial",
+      "slug": "Balance_is_Key_A_Cinematog_Balance_is_Key_Cinematography",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#103010",
+        "#705050",
+        "#105010"
+      ],
+      "file_path": "studies/Balance_is_Key_A_Cinematog_Balance_is_Key_Cinematography.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Balance_is_Key_A_Cinematog_Balance_is_Key_Cinematography",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Balance_is_Key_A_Cinematog_Balance_is_Key_Cinematography.md"
+    },
+    {
+      "source_id": "VFX_Artists_React_to_Bad_Great_CGi_46_QzT3SoBfEaQ",
+      "title": "Ghostbusters Courtroom Ghost & Wire Drag – Practical VFX Lighting & Color Analysis",
+      "slug": "VFX_Artists_React_to_Bad_Gre_Ghostbusters_Courtroom_Ghost_W",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#F0F0F0",
+        "#303030",
+        "#505050",
+        "#909090"
+      ],
+      "file_path": "studies/VFX_Artists_React_to_Bad_Gre_Ghostbusters_Courtroom_Ghost_W.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/VFX_Artists_React_to_Bad_Gre_Ghostbusters_Courtroom_Ghost_W",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/VFX_Artists_React_to_Bad_Gre_Ghostbusters_Courtroom_Ghost_W.md"
+    },
+    {
+      "source_id": "42edb19b8f53e4f95fd0f803b4a315fa",
+      "title": "The Clonger: Lord of Floating Peaks – Epic Fantasy Landscape Lighting",
+      "slug": "42edb19b8f53e4f95fd0f803b4a3_The_Clonger_Lord_of_Floating_Pe",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303050",
+        "#507090",
+        "#101010",
+        "#90B0D0",
+        "#7090B0"
+      ],
+      "file_path": "studies/42edb19b8f53e4f95fd0f803b4a3_The_Clonger_Lord_of_Floating_Pe.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/42edb19b8f53e4f95fd0f803b4a3_The_Clonger_Lord_of_Floating_Pe",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/42edb19b8f53e4f95fd0f803b4a3_The_Clonger_Lord_of_Floating_Pe.md"
+    },
+    {
+      "source_id": "6360234bbb148dc875f4f682300467cb",
+      "title": "Karanlık Ormanda Altın Sessizlik: Beyaz Ruhların Işıklandırılmış Çiçekli Alanı",
+      "slug": "6360234bbb148dc875f4f6823004_Karanl_k_Ormanda_Alt_n_Sessizlik",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303010",
+        "#101010",
+        "#301010",
+        "#303030",
+        "#505030"
+      ],
+      "file_path": "studies/6360234bbb148dc875f4f6823004_Karanl_k_Ormanda_Alt_n_Sessizlik.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/6360234bbb148dc875f4f6823004_Karanl_k_Ormanda_Alt_n_Sessizlik",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/6360234bbb148dc875f4f6823004_Karanl_k_Ormanda_Alt_n_Sessizlik.md"
+    },
+    {
+      "source_id": "a724af1c69b6140aa8246546dfed4606",
+      "title": "Yıkık Kuleler ve İki Yolcu – Sessiz Bir Zamanın Işığı",
+      "slug": "a724af1c69b6140aa8246546dfed_Y_k_k_Kuleler_ve_ki_Yolcu_Ses",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#505050",
+        "#7090B0",
+        "#707050",
+        "#B0D0D0",
+        "#303030"
+      ],
+      "file_path": "studies/a724af1c69b6140aa8246546dfed_Y_k_k_Kuleler_ve_ki_Yolcu_Ses.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/a724af1c69b6140aa8246546dfed_Y_k_k_Kuleler_ve_ki_Yolcu_Ses",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/a724af1c69b6140aa8246546dfed_Y_k_k_Kuleler_ve_ki_Yolcu_Ses.md"
+    },
+    {
+      "source_id": "Motivated_Lighting_Examples_by_Roger_Deakins_Cinematography_Techniques_Ep__4_X3906cbElbQ",
+      "title": "Roger Deakins Motivated Lighting – 1917 Oil Lamps & Practical Set Lighting",
+      "slug": "Motivated_Lighting_Examples_Roger_Deakins_Motivated_Lighting",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303010",
+        "#301010",
+        "#503010",
+        "#505030"
+      ],
+      "file_path": "studies/Motivated_Lighting_Examples_Roger_Deakins_Motivated_Lighting.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Motivated_Lighting_Examples_Roger_Deakins_Motivated_Lighting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Motivated_Lighting_Examples_Roger_Deakins_Motivated_Lighting.md"
+    },
+    {
+      "source_id": "be96f0c093ce52468d201c628e2f1308",
+      "title": "Üç Katmanlı Fantastik Manzara: Altın Saat, Sisli Dağ Kalesi ve Gölgeli Harabeler",
+      "slug": "be96f0c093ce52468d201c628e2f_Katmanl_Fantastik_Manzara_A",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505050",
+        "#303030",
+        "#707070",
+        "#909090"
+      ],
+      "file_path": "studies/be96f0c093ce52468d201c628e2f_Katmanl_Fantastik_Manzara_A.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/be96f0c093ce52468d201c628e2f_Katmanl_Fantastik_Manzara_A",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/be96f0c093ce52468d201c628e2f_Katmanl_Fantastik_Manzara_A.md"
+    },
+    {
+      "source_id": "64933600eb771d6d273180a9816fa901",
+      "title": "Kızıl Örümcü ve Kırmızı Yapraklı Orman - Fantastik Karakter Sahnesi",
+      "slug": "64933600eb771d6d273180a9816f_K_z_l_r_mc_ve_K_rm_z_Yaprakl",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#705050",
+        "#503030",
+        "#505050",
+        "#501030",
+        "#B07070"
+      ],
+      "file_path": "studies/64933600eb771d6d273180a9816f_K_z_l_r_mc_ve_K_rm_z_Yaprakl.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/64933600eb771d6d273180a9816f_K_z_l_r_mc_ve_K_rm_z_Yaprakl",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/64933600eb771d6d273180a9816f_K_z_l_r_mc_ve_K_rm_z_Yaprakl.md"
+    },
+    {
+      "source_id": "d1653df8e5800d555d962f7414094f42",
+      "title": "Kurtulmuş Kahraman ve Korsan – Altın Saat Kuyusundaki Yüzleşme",
+      "slug": "d1653df8e5800d555d962f741409_Kurtulmu_Kahraman_ve_Korsan_A",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0D0",
+        "#F0D0B0",
+        "#705050",
+        "#B09070",
+        "#907070"
+      ],
+      "file_path": "studies/d1653df8e5800d555d962f741409_Kurtulmu_Kahraman_ve_Korsan_A.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/d1653df8e5800d555d962f741409_Kurtulmu_Kahraman_ve_Korsan_A",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/d1653df8e5800d555d962f741409_Kurtulmu_Kahraman_ve_Korsan_A.md"
+    },
+    {
+      "source_id": "9dd32b8f30ab6f9b0879c5ed88095a21",
+      "title": "Jupiter Ascending - RAFAEL 2011: Altın Saatli Katedral Koridoru",
+      "slug": "9dd32b8f30ab6f9b0879c5ed8809_Jupiter_Ascending_RAFAEL_2011",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#707050",
+        "#505050",
+        "#909070"
+      ],
+      "file_path": "studies/9dd32b8f30ab6f9b0879c5ed8809_Jupiter_Ascending_RAFAEL_2011.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/9dd32b8f30ab6f9b0879c5ed8809_Jupiter_Ascending_RAFAEL_2011",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/9dd32b8f30ab6f9b0879c5ed8809_Jupiter_Ascending_RAFAEL_2011.md"
+    },
+    {
+      "source_id": "10643c7ab1563a53a73b809b9aa824d3",
+      "title": "Sakura Dağı ve Kayalık Müstakim Köy - Sinematik Doğa Işıklandırma",
+      "slug": "10643c7ab1563a53a73b809b9aa8_Sakura_Da_ve_Kayal_k_M_stakim",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#303050",
+        "#505050",
+        "#301010"
+      ],
+      "file_path": "studies/10643c7ab1563a53a73b809b9aa8_Sakura_Da_ve_Kayal_k_M_stakim.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/10643c7ab1563a53a73b809b9aa8_Sakura_Da_ve_Kayal_k_M_stakim",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/10643c7ab1563a53a73b809b9aa8_Sakura_Da_ve_Kayal_k_M_stakim.md"
+    },
+    {
+      "source_id": "830669ab8e82e5c5f00dfd35fbdad03b",
+      "title": "Dağ Zirvesindeki Tek Yürüyüş – Işık ve Gölge Hissiyatı",
+      "slug": "830669ab8e82e5c5f00dfd35fbda_Da_Zirvesindeki_Tek_Y_r_y_I",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#B0B0B0",
+        "#707070",
+        "#303030",
+        "#909090",
+        "#505050"
+      ],
+      "file_path": "studies/830669ab8e82e5c5f00dfd35fbda_Da_Zirvesindeki_Tek_Y_r_y_I.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/830669ab8e82e5c5f00dfd35fbda_Da_Zirvesindeki_Tek_Y_r_y_I",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/830669ab8e82e5c5f00dfd35fbda_Da_Zirvesindeki_Tek_Y_r_y_I.md"
+    },
+    {
+      "source_id": "23b10f5006bc61620309f4b3ea42f77e",
+      "title": "Kırmızı Saçlı Yolcu ve Büyük Gölge - Dağ Arası Alan",
+      "slug": "23b10f5006bc61620309f4b3ea42_K_rm_z_Sa_l_Yolcu_ve_B_y_k_G_l",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#307050",
+        "#909090",
+        "#309050",
+        "#F0F070",
+        "#F0F0F0"
+      ],
+      "file_path": "studies/23b10f5006bc61620309f4b3ea42_K_rm_z_Sa_l_Yolcu_ve_B_y_k_G_l.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/23b10f5006bc61620309f4b3ea42_K_rm_z_Sa_l_Yolcu_ve_B_y_k_G_l",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/23b10f5006bc61620309f4b3ea42_K_rm_z_Sa_l_Yolcu_ve_B_y_k_G_l.md"
+    },
+    {
+      "source_id": "d16c4a6e314295b376cfa0e3638f124d",
+      "title": "Post-Apocalyptic Desert Gas Station – Golden Hour Chiaroscuro",
+      "slug": "d16c4a6e314295b376cfa0e3638f_Post_Apocalyptic_Desert_Gas_Stat",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#907050",
+        "#B0B0D0",
+        "#B0B0B0",
+        "#303030",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/d16c4a6e314295b376cfa0e3638f_Post_Apocalyptic_Desert_Gas_Stat.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/d16c4a6e314295b376cfa0e3638f_Post_Apocalyptic_Desert_Gas_Stat",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/d16c4a6e314295b376cfa0e3638f_Post_Apocalyptic_Desert_Gas_Stat.md"
+    },
+    {
+      "source_id": "0f79084085d2484e73ddb1644251b757",
+      "title": "Altın Çığlık Çukuru - Dağlık Çöl Sahnesi",
+      "slug": "0f79084085d2484e73ddb1644251_Alt_n_l_k_ukuru_Da_l_k_l",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#503030",
+        "#705030",
+        "#F0F0F0",
+        "#705050"
+      ],
+      "file_path": "studies/0f79084085d2484e73ddb1644251_Alt_n_l_k_ukuru_Da_l_k_l.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/0f79084085d2484e73ddb1644251_Alt_n_l_k_ukuru_Da_l_k_l",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/0f79084085d2484e73ddb1644251_Alt_n_l_k_ukuru_Da_l_k_l.md"
+    },
+    {
+      "source_id": "9f288043f2994d71f33f6c178c3cd062",
+      "title": "Floating Archipelago Under Moonlit Teal Skies",
+      "slug": "9f288043f2994d71f33f6c178c3c_Floating_Archipelago_Under_Moonl",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#D0F0F0",
+        "#90B0D0",
+        "#B0D0F0",
+        "#103050"
+      ],
+      "file_path": "studies/9f288043f2994d71f33f6c178c3c_Floating_Archipelago_Under_Moonl.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/9f288043f2994d71f33f6c178c3c_Floating_Archipelago_Under_Moonl",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/9f288043f2994d71f33f6c178c3c_Floating_Archipelago_Under_Moonl.md"
+    },
+    {
+      "source_id": "cf05dc1f9fe540773fe48436202cf2a2",
+      "title": "Altın Saat Kaya Sahili - Sıcak Chiaroscuro Manzarası",
+      "slug": "cf05dc1f9fe540773fe48436202c_Alt_n_Saat_Kaya_Sahili_S_cak_C",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#90B0D0",
+        "#F07050",
+        "#F0F0F0",
+        "#D0D0F0",
+        "#F07070"
+      ],
+      "file_path": "studies/cf05dc1f9fe540773fe48436202c_Alt_n_Saat_Kaya_Sahili_S_cak_C.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/cf05dc1f9fe540773fe48436202c_Alt_n_Saat_Kaya_Sahili_S_cak_C",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/cf05dc1f9fe540773fe48436202c_Alt_n_Saat_Kaya_Sahili_S_cak_C.md"
+    },
+    {
+      "source_id": "29ad4fca5dccdff3ee83d7cbdbb46804",
+      "title": "Kanyon Merkezi Oazis – Sıcak Gün Işığı ve Volumetrik Bulutlu Atmosfer",
+      "slug": "29ad4fca5dccdff3ee83d7cbdbb4_Kanyon_Merkezi_Oazis_S_cak_G_n",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505050",
+        "#9090B0",
+        "#303050",
+        "#F0F0D0"
+      ],
+      "file_path": "studies/29ad4fca5dccdff3ee83d7cbdbb4_Kanyon_Merkezi_Oazis_S_cak_G_n.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/29ad4fca5dccdff3ee83d7cbdbb4_Kanyon_Merkezi_Oazis_S_cak_G_n",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/29ad4fca5dccdff3ee83d7cbdbb4_Kanyon_Merkezi_Oazis_S_cak_G_n.md"
+    },
+    {
+      "source_id": "b48b19bad6cde5d12139fc3b28be5822",
+      "title": "Altın Orman Vadisi - Sürrealist Fantastik Manzara",
+      "slug": "b48b19bad6cde5d12139fc3b28be_Alt_n_Orman_Vadisi_S_rrealist",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#503030",
+        "#505050",
+        "#705050",
+        "#503050"
+      ],
+      "file_path": "studies/b48b19bad6cde5d12139fc3b28be_Alt_n_Orman_Vadisi_S_rrealist.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/b48b19bad6cde5d12139fc3b28be_Alt_n_Orman_Vadisi_S_rrealist",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/b48b19bad6cde5d12139fc3b28be_Alt_n_Orman_Vadisi_S_rrealist.md"
+    },
+    {
+      "source_id": "b0863bb8e1ccecfa570d7aedbbc18a9e",
+      "title": "Golden Hour Balcony Overlooking Ancient Ruins",
+      "slug": "b0863bb8e1ccecfa570d7aedbbc1_Golden_Hour_Balcony_Overlooking",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505030",
+        "#505050",
+        "#707070",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/b0863bb8e1ccecfa570d7aedbbc1_Golden_Hour_Balcony_Overlooking.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/b0863bb8e1ccecfa570d7aedbbc1_Golden_Hour_Balcony_Overlooking",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/b0863bb8e1ccecfa570d7aedbbc1_Golden_Hour_Balcony_Overlooking.md"
+    },
+    {
+      "source_id": "abe20e0270773ca3768ff691621398c5",
+      "title": "Dağ Arası Göl Manzarası – Doğal Gün Işığı ve Derin Gölge Kontrastı",
+      "slug": "abe20e0270773ca3768ff6916213_Da_Aras_G_l_Manzaras_Do_al",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#303050",
+        "#103030",
+        "#101010",
+        "#305050"
+      ],
+      "file_path": "studies/abe20e0270773ca3768ff6916213_Da_Aras_G_l_Manzaras_Do_al.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/abe20e0270773ca3768ff6916213_Da_Aras_G_l_Manzaras_Do_al",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/abe20e0270773ca3768ff6916213_Da_Aras_G_l_Manzaras_Do_al.md"
+    },
+    {
+      "source_id": "c13a9ff4a7afdeff8cf79b994a9538a0",
+      "title": "Altın Orman Yolu - Sıcak Gün Işığı ve Volumetrik Sis",
+      "slug": "c13a9ff4a7afdeff8cf79b994a95_Alt_n_Orman_Yolu_S_cak_G_n_I",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#503030",
+        "#503050",
+        "#705050",
+        "#705030"
+      ],
+      "file_path": "studies/c13a9ff4a7afdeff8cf79b994a95_Alt_n_Orman_Yolu_S_cak_G_n_I.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/c13a9ff4a7afdeff8cf79b994a95_Alt_n_Orman_Yolu_S_cak_G_n_I",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/c13a9ff4a7afdeff8cf79b994a95_Alt_n_Orman_Yolu_S_cak_G_n_I.md"
+    },
+    {
+      "source_id": "ab7d188f0974e062f3775cb7ca510c59",
+      "title": "Mist-Covered Canyon Valley – Golden Hour Environmental Lighting",
+      "slug": "ab7d188f0974e062f3775cb7ca51_Mist_Covered_Canyon_Valley_Gol",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#D0D0D0",
+        "#707070",
+        "#505050",
+        "#303010",
+        "#101010"
+      ],
+      "file_path": "studies/ab7d188f0974e062f3775cb7ca51_Mist_Covered_Canyon_Valley_Gol.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/ab7d188f0974e062f3775cb7ca51_Mist_Covered_Canyon_Valley_Gol",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/ab7d188f0974e062f3775cb7ca51_Mist_Covered_Canyon_Valley_Gol.md"
+    },
+    {
+      "source_id": "3934ba729ba9083cbfd5bb5371460c17",
+      "title": "Orman Kenarında Tek Başına Bekleyen Yolcu – Altın Saat Işıklandırma",
+      "slug": "3934ba729ba9083cbfd5bb537146_Orman_Kenar_nda_Tek_Ba_na_Bekle",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F4D35E",
+        "#2E7D32",
+        "#4A90E2",
+        "#8B4513",
+        "#303030"
+      ],
+      "file_path": "studies/3934ba729ba9083cbfd5bb537146_Orman_Kenar_nda_Tek_Ba_na_Bekle.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/3934ba729ba9083cbfd5bb537146_Orman_Kenar_nda_Tek_Ba_na_Bekle",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/3934ba729ba9083cbfd5bb537146_Orman_Kenar_nda_Tek_Ba_na_Bekle.md"
+    },
+    {
+      "source_id": "af9752f0a81c142ebfe2bd3aabec70cf",
+      "title": "Yeşil Vadide Doğal Gün Işığı ve Hacimsel Bulut Hüzmesi",
+      "slug": "af9752f0a81c142ebfe2bd3aabec_Ye_il_Vadide_Do_al_G_n_I_ve",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#90B050",
+        "#709050",
+        "#B0D0D0",
+        "#303030",
+        "#90D0D0"
+      ],
+      "file_path": "studies/af9752f0a81c142ebfe2bd3aabec_Ye_il_Vadide_Do_al_G_n_I_ve.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/af9752f0a81c142ebfe2bd3aabec_Ye_il_Vadide_Do_al_G_n_I_ve",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/af9752f0a81c142ebfe2bd3aabec_Ye_il_Vadide_Do_al_G_n_I_ve.md"
+    },
+    {
+      "source_id": "186878f697ac2b090f8c5c65140cf117",
+      "title": "Ormanla Birleşmiş Katedral Harabeleri – Doğal Gün Işığı ve Sürgün Yeşil",
+      "slug": "186878f697ac2b090f8c5c65140c_Ormanla_Birle_mi_Katedral_Harab",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#303010",
+        "#505050",
+        "#305030",
+        "#707050"
+      ],
+      "file_path": "studies/186878f697ac2b090f8c5c65140c_Ormanla_Birle_mi_Katedral_Harab.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/186878f697ac2b090f8c5c65140c_Ormanla_Birle_mi_Katedral_Harab",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/186878f697ac2b090f8c5c65140c_Ormanla_Birle_mi_Katedral_Harab.md"
+    },
+    {
+      "source_id": "69e491e7a70140e9461dabde70987e53",
+      "title": "Altın Saat Dağ Manzarası – Sıcak Chiaroscuro",
+      "slug": "69e491e7a70140e9461dabde7098_Alt_n_Saat_Da_Manzaras_S_cak",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#503030",
+        "#303030",
+        "#B07050",
+        "#505070",
+        "#7090B0"
+      ],
+      "file_path": "studies/69e491e7a70140e9461dabde7098_Alt_n_Saat_Da_Manzaras_S_cak.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/69e491e7a70140e9461dabde7098_Alt_n_Saat_Da_Manzaras_S_cak",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/69e491e7a70140e9461dabde7098_Alt_n_Saat_Da_Manzaras_S_cak.md"
+    },
+    {
+      "source_id": "141f74b2cbaee32bc6c57fe7188144ca",
+      "title": "Altın Akşamda Sürülen Dağ Yolu ve Efsanevi Kök Ağacı",
+      "slug": "141f74b2cbaee32bc6c57fe71881_Alt_n_Ak_amda_S_r_len_Da_Yolu_v",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F09090",
+        "#F0B0D0",
+        "#F0D0D0",
+        "#B0B0B0",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/141f74b2cbaee32bc6c57fe71881_Alt_n_Ak_amda_S_r_len_Da_Yolu_v.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/141f74b2cbaee32bc6c57fe71881_Alt_n_Ak_amda_S_r_len_Da_Yolu_v",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/141f74b2cbaee32bc6c57fe71881_Alt_n_Ak_amda_S_r_len_Da_Yolu_v.md"
+    },
+    {
+      "source_id": "I_Remade_Spirited_Away_but_Realistically_Bm_rreNjEkM",
+      "title": "Spirited Away Realistic Remake – Golden Hour Silhouette & Chiaroscuro Look",
+      "slug": "I_Remade_Spirited_Away_but_R_Spirited_Away_Realistic_Remake",
+      "category": "natural_daylight_golden_hour",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#503030",
+        "#303030",
+        "#505030",
+        "#FFAE42"
+      ],
+      "file_path": "studies/I_Remade_Spirited_Away_but_R_Spirited_Away_Realistic_Remake.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/I_Remade_Spirited_Away_but_R_Spirited_Away_Realistic_Remake",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/I_Remade_Spirited_Away_but_R_Spirited_Away_Realistic_Remake.md"
+    },
+    {
+      "source_id": "The_Shading_Lesson_That_Made_My_Art_Career_Possible_DQ5QF0q4QqQ",
+      "title": "The Shading Lesson That Made My Art Career Possible - Light & Shadow Family Fundamentals",
+      "slug": "The_Shading_Lesson_That_Made_The_Shading_Lesson_That_Made_My",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#F0F0F0",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/The_Shading_Lesson_That_Made_The_Shading_Lesson_That_Made_My.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Shading_Lesson_That_Made_The_Shading_Lesson_That_Made_My",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Shading_Lesson_That_Made_The_Shading_Lesson_That_Made_My.md"
+    },
+    {
+      "source_id": "Photoreal_Volumetrics_in_Blender_0xZby2ObL6o",
+      "title": "Photo-Realistic Volumetrics in Blender: Mountain Fog & Atmosphere",
+      "slug": "Photoreal_Volumetrics_in_Ble_Photo_Realistic_Volumetrics_in_B",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#707070",
+        "#909090"
+      ],
+      "file_path": "studies/Photoreal_Volumetrics_in_Ble_Photo_Realistic_Volumetrics_in_B.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Photoreal_Volumetrics_in_Ble_Photo_Realistic_Volumetrics_in_B",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Photoreal_Volumetrics_in_Ble_Photo_Realistic_Volumetrics_in_B.md"
+    },
+    {
+      "source_id": "43952aa748df362d7f262f50a8d4f46f",
+      "title": "Krakenhar – Maxmilien de Bellegarde: Koyu Metalik Rönesans Rüstü Karakter",
+      "slug": "43952aa748df362d7f262f50a8d4_Krakenhar_Maxmilien_de_Bellega",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#101010",
+        "#707070",
+        "#303030",
+        "#505050"
+      ],
+      "file_path": "studies/43952aa748df362d7f262f50a8d4_Krakenhar_Maxmilien_de_Bellega.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/43952aa748df362d7f262f50a8d4_Krakenhar_Maxmilien_de_Bellega",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/43952aa748df362d7f262f50a8d4_Krakenhar_Maxmilien_de_Bellega.md"
+    },
+    {
+      "source_id": "The_Lighting_Techniques_That_Make_Films_Look_Expensive_XjCP1fUT0xM",
+      "title": "Cinematic Lighting Principles for Expensive-Looking Short Films",
+      "slug": "The_Lighting_Techniques_That_Cinematic_Lighting_Principles_fo",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#301010",
+        "#303010",
+        "#505050"
+      ],
+      "file_path": "studies/The_Lighting_Techniques_That_Cinematic_Lighting_Principles_fo.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Lighting_Techniques_That_Cinematic_Lighting_Principles_fo",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Lighting_Techniques_That_Cinematic_Lighting_Principles_fo.md"
+    },
+    {
+      "source_id": "9d9ebe5d928f4181ac7751de2d5c8b63",
+      "title": "Mavi Gölgeli Dağlık Kaya Tapınak Sahnesi",
+      "slug": "9d9ebe5d928f4181ac7751de2d5c_Mavi_G_lgeli_Da_l_k_Kaya_Tap_nak",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#103030",
+        "#305050",
+        "#90D0D0",
+        "#70B0D0",
+        "#509090"
+      ],
+      "file_path": "studies/9d9ebe5d928f4181ac7751de2d5c_Mavi_G_lgeli_Da_l_k_Kaya_Tap_nak.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/9d9ebe5d928f4181ac7751de2d5c_Mavi_G_lgeli_Da_l_k_Kaya_Tap_nak",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/9d9ebe5d928f4181ac7751de2d5c_Mavi_G_lgeli_Da_l_k_Kaya_Tap_nak.md"
+    },
+    {
+      "source_id": "b2dd29d40e3f1a35531c3ac455d64550",
+      "title": "Gök Kulesi ve Fırtına Öncesi Sessizlik",
+      "slug": "b2dd29d40e3f1a35531c3ac455d6_G_k_Kulesi_ve_F_rt_na_ncesi_Ses",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505050",
+        "#705030",
+        "#303050",
+        "#707070"
+      ],
+      "file_path": "studies/b2dd29d40e3f1a35531c3ac455d6_G_k_Kulesi_ve_F_rt_na_ncesi_Ses.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/b2dd29d40e3f1a35531c3ac455d6_G_k_Kulesi_ve_F_rt_na_ncesi_Ses",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/b2dd29d40e3f1a35531c3ac455d6_G_k_Kulesi_ve_F_rt_na_ncesi_Ses.md"
+    },
+    {
+      "source_id": "9cdbd92ccf0022aa77c58ee0c415089b",
+      "title": "Kutsal Koruyucuların Arka Kapısı – Antik Mermer ve Yeşil Patina",
+      "slug": "9cdbd92ccf0022aa77c58ee0c415_Kutsal_Koruyucular_n_Arka_Kap_s",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505050",
+        "#101010",
+        "#707070",
+        "#909070"
+      ],
+      "file_path": "studies/9cdbd92ccf0022aa77c58ee0c415_Kutsal_Koruyucular_n_Arka_Kap_s.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/9cdbd92ccf0022aa77c58ee0c415_Kutsal_Koruyucular_n_Arka_Kap_s",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/9cdbd92ccf0022aa77c58ee0c415_Kutsal_Koruyucular_n_Arka_Kap_s.md"
+    },
+    {
+      "source_id": "618316c33cb7b909fc3a0e61b732a85d",
+      "title": "Dev Kafatası ve Yeşil Orman Sahnesi - Koyu Dramatik Işıklandırma",
+      "slug": "618316c33cb7b909fc3a0e61b732_Dev_Kafatas_ve_Ye_il_Orman_Sahn",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#507050",
+        "#103010",
+        "#303030",
+        "#505050"
+      ],
+      "file_path": "studies/618316c33cb7b909fc3a0e61b732_Dev_Kafatas_ve_Ye_il_Orman_Sahn.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/618316c33cb7b909fc3a0e61b732_Dev_Kafatas_ve_Ye_il_Orman_Sahn",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/618316c33cb7b909fc3a0e61b732_Dev_Kafatas_ve_Ye_il_Orman_Sahn.md"
+    },
+    {
+      "source_id": "The_Secret_to_Cinematic_Fog_in_Blender_You_Won_t_Believe_How_Easy_It_Is_Lp_-6a9PRpI",
+      "title": "Cinematic Fog & Volumetric Lighting for Product Renders",
+      "slug": "The_Secret_to_Cinematic_Fog_Cinematic_Fog_Volumetric_Light",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#909090",
+        "#707070"
+      ],
+      "file_path": "studies/The_Secret_to_Cinematic_Fog_Cinematic_Fog_Volumetric_Light.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Secret_to_Cinematic_Fog_Cinematic_Fog_Volumetric_Light",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Secret_to_Cinematic_Fog_Cinematic_Fog_Volumetric_Light.md"
+    },
+    {
+      "source_id": "Stop_Pointing_Your_Camera_at_Windows_No_Budget_Lighting_1dYmFbwXiXg",
+      "title": "Stop Pointing Your Camera at Windows – No Budget Lighting",
+      "slug": "Stop_Pointing_Your_Camera_at_Stop_Pointing_Your_Camera_at_Win",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#305050",
+        "#103030"
+      ],
+      "file_path": "studies/Stop_Pointing_Your_Camera_at_Stop_Pointing_Your_Camera_at_Win.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Stop_Pointing_Your_Camera_at_Stop_Pointing_Your_Camera_at_Win",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Stop_Pointing_Your_Camera_at_Stop_Pointing_Your_Camera_at_Win.md"
+    },
+    {
+      "source_id": "We_Put_Voldemort_in_Other_Movies_PtC4f8gcf74",
+      "title": "Voldemort'un Diğer Filmlerdeki Yansıması: Yüksek Kontrastlı Karakter Işıklandırma ve Renk Analizi",
+      "slug": "We_Put_Voldemort_in_Other_Mo_Voldemort_un_Di_er_Filmlerdeki_Y",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#707070",
+        "#F0F0F0",
+        "#505050"
+      ],
+      "file_path": "studies/We_Put_Voldemort_in_Other_Mo_Voldemort_un_Di_er_Filmlerdeki_Y.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/We_Put_Voldemort_in_Other_Mo_Voldemort_un_Di_er_Filmlerdeki_Y",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/We_Put_Voldemort_in_Other_Mo_Voldemort_un_Di_er_Filmlerdeki_Y.md"
+    },
+    {
+      "source_id": "cec9b94c0e70eefb6644093fe95b381b",
+      "title": "Mağara Girişi Karanlıkta Tek Başına Yürüyen Seyahatçi",
+      "slug": "cec9b94c0e70eefb6644093fe95b_Ma_ara_Giri_i_Karanl_kta_Tek_Ba",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#505030",
+        "#103030",
+        "#707050",
+        "#505050"
+      ],
+      "file_path": "studies/cec9b94c0e70eefb6644093fe95b_Ma_ara_Giri_i_Karanl_kta_Tek_Ba.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/cec9b94c0e70eefb6644093fe95b_Ma_ara_Giri_i_Karanl_kta_Tek_Ba",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/cec9b94c0e70eefb6644093fe95b_Ma_ara_Giri_i_Karanl_kta_Tek_Ba.md"
+    },
+    {
+      "source_id": "8cef6ee36f9a99e937bb4393e64b3041",
+      "title": "Altın Kristal Tavuk - Sıcak Hacimsel Işıklandırma ve Yüksek Kontrast",
+      "slug": "8cef6ee36f9a99e937bb4393e64b_Alt_n_Kristal_Tavuk_S_cak_Haci",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#D0D0D0",
+        "#701010",
+        "#F0D0D0",
+        "#501010",
+        "#901010"
+      ],
+      "file_path": "studies/8cef6ee36f9a99e937bb4393e64b_Alt_n_Kristal_Tavuk_S_cak_Haci.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/8cef6ee36f9a99e937bb4393e64b_Alt_n_Kristal_Tavuk_S_cak_Haci",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/8cef6ee36f9a99e937bb4393e64b_Alt_n_Kristal_Tavuk_S_cak_Haci.md"
+    },
+    {
+      "source_id": "How_to_Use_Blender_s_Sunbeam_Node_Tutorial_rDkvpEm7gj0",
+      "title": "Blender Sunbeam Node ile Gece Kamp Sahnesi Işıklandırma ve Renk Çözümlemesi",
+      "slug": "How_to_Use_Blender_s_Sunbeam_Blender_Sunbeam_Node_ile_Gece_Ka",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#F0F0F0",
+        "#707070"
+      ],
+      "file_path": "studies/How_to_Use_Blender_s_Sunbeam_Blender_Sunbeam_Node_ile_Gece_Ka.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_Use_Blender_s_Sunbeam_Blender_Sunbeam_Node_ile_Gece_Ka",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_Use_Blender_s_Sunbeam_Blender_Sunbeam_Node_ile_Gece_Ka.md"
+    },
+    {
+      "source_id": "The_Chord_Progressions_-_A_Cinematography_Breakdown_maVEQoPTUzs",
+      "title": "Amazon Reklamı - Opera Sahnesi Işıklama ve Renk Analizi",
+      "slug": "The_Chord_Progressions_A_C_Amazon_Reklam_Opera_Sahnesi_I",
+      "category": "volumetric_atmosphere_fog",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303010",
+        "#301010",
+        "#503010",
+        "#505030"
+      ],
+      "file_path": "studies/The_Chord_Progressions_A_C_Amazon_Reklam_Opera_Sahnesi_I.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Chord_Progressions_A_C_Amazon_Reklam_Opera_Sahnesi_I",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Chord_Progressions_A_C_Amazon_Reklam_Opera_Sahnesi_I.md"
+    },
+    {
+      "source_id": "The_KEY_LIGHT_FILL_LIGHT_and_HAIR_LIGHT_and_Rim_Kicker_for_Portrait_Photogra_xdMVtnkMW74",
+      "title": "Portrait Key Light, Fill Light, Hair Light & Rim/Kicker Lighting Setup",
+      "slug": "The_KEY_LIGHT_FILL_LIGHT_and_Portrait_Key_Light_Fill_Light",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505050",
+        "#303030",
+        "#301010",
+        "#303050"
+      ],
+      "file_path": "studies/The_KEY_LIGHT_FILL_LIGHT_and_Portrait_Key_Light_Fill_Light.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_KEY_LIGHT_FILL_LIGHT_and_Portrait_Key_Light_Fill_Light",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_KEY_LIGHT_FILL_LIGHT_and_Portrait_Key_Light_Fill_Light.md"
+    },
+    {
+      "source_id": "The_9_types_of_portrait_lighting_photographers_need_to_know-whether_they_re_on_l_c7gpFQwtF68",
+      "title": "Nine Portrait Lighting Patterns – Clock-Face Lighting Theory",
+      "slug": "The_9_types_of_portrait_ligh_Nine_Portrait_Lighting_Patterns",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#F0F0F0",
+        "#101010",
+        "#101030",
+        "#301010",
+        "#303030"
+      ],
+      "file_path": "studies/The_9_types_of_portrait_ligh_Nine_Portrait_Lighting_Patterns.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_9_types_of_portrait_ligh_Nine_Portrait_Lighting_Patterns",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_9_types_of_portrait_ligh_Nine_Portrait_Lighting_Patterns.md"
+    },
+    {
+      "source_id": "NEW_AI_Magic_Mask_TUTORIAL_in_DaVinci_Resolve_20_-_Using_a_Real_NETFLIX_Show_DmQKedj3r2E",
+      "title": "Netflix Show DaVinci Resolve AI Magic Mask Tutorial – Chiaroscuro Interview Lighting Look",
+      "slug": "NEW_AI_Magic_Mask_TUTORIAL_i_Netflix_Show_DaVinci_Resolve_AI",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#301030",
+        "#101030"
+      ],
+      "file_path": "studies/NEW_AI_Magic_Mask_TUTORIAL_i_Netflix_Show_DaVinci_Resolve_AI.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/NEW_AI_Magic_Mask_TUTORIAL_i_Netflix_Show_DaVinci_Resolve_AI",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/NEW_AI_Magic_Mask_TUTORIAL_i_Netflix_Show_DaVinci_Resolve_AI.md"
+    },
+    {
+      "source_id": "The_Simple_Portrait_-_Cinematography_in_a_Single_Shot_d05VzB6k_10",
+      "title": "The Simple Portrait - Cinematography in a Single Shot",
+      "slug": "The_Simple_Portrait_Cinema_The_Simple_Portrait_Cinematogr",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#101030",
+        "#301050"
+      ],
+      "file_path": "studies/The_Simple_Portrait_Cinema_The_Simple_Portrait_Cinematogr.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Simple_Portrait_Cinema_The_Simple_Portrait_Cinematogr",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Simple_Portrait_Cinema_The_Simple_Portrait_Cinematogr.md"
+    },
+    {
+      "source_id": "How_Can_A_Hybrid_LED_Light_Help_Your_Craft_-_Godox_FV150_0YMwyuEgfos",
+      "title": "Godox FV150 Hibrit LED Işıkla Chiaroscuro Portre ve Stüdyo Kurulumu",
+      "slug": "How_Can_A_Hybrid_LED_Light_H_Godox_FV150_Hibrit_LED_I_kla_Ch",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#F0F0F0",
+        "#D0F0F0",
+        "#B0B0B0",
+        "#D0D0D0"
+      ],
+      "file_path": "studies/How_Can_A_Hybrid_LED_Light_H_Godox_FV150_Hibrit_LED_I_kla_Ch.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_Can_A_Hybrid_LED_Light_H_Godox_FV150_Hibrit_LED_I_kla_Ch",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_Can_A_Hybrid_LED_Light_H_Godox_FV150_Hibrit_LED_I_kla_Ch.md"
+    },
+    {
+      "source_id": "Build_Your_Resolve_Toolkit_for_Proper_Exposure_BrsyIBw974c",
+      "title": "DaVinci Resolve Exposure Toolkit – Chiaroscuro Portrait Before/After Grade",
+      "slug": "Build_Your_Resolve_Toolkit_f_DaVinci_Resolve_Exposure_Toolkit",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#301010",
+        "#101030",
+        "#F0F0F0"
+      ],
+      "file_path": "studies/Build_Your_Resolve_Toolkit_f_DaVinci_Resolve_Exposure_Toolkit.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Build_Your_Resolve_Toolkit_f_DaVinci_Resolve_Exposure_Toolkit",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Build_Your_Resolve_Toolkit_f_DaVinci_Resolve_Exposure_Toolkit.md"
+    },
+    {
+      "source_id": "Master_Your_Headshot_Setup_with_These_Expert_Tips_VBeyq3ozhcw",
+      "title": "Master Your Headshot Setup with These Expert Tips",
+      "slug": "Master_Your_Headshot_Setup_w_Master_Your_Headshot_Setup_with",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#909090",
+        "#505050",
+        "#503030"
+      ],
+      "file_path": "studies/Master_Your_Headshot_Setup_w_Master_Your_Headshot_Setup_with.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Master_Your_Headshot_Setup_w_Master_Your_Headshot_Setup_with",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Master_Your_Headshot_Setup_w_Master_Your_Headshot_Setup_with.md"
+    },
+    {
+      "source_id": "How_Far_Can_You_Move_the_Lights_for_a_Close-Up_0UhrSM9YLo4",
+      "title": "Close-Up Işığı Taşıma ve Chiaroscuro Portre Işıklandırma",
+      "slug": "How_Far_Can_You_Move_the_Lig_Close_Up_I_Ta_ma_ve_Chiaros",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505050",
+        "#707070",
+        "#303030",
+        "#507050"
+      ],
+      "file_path": "studies/How_Far_Can_You_Move_the_Lig_Close_Up_I_Ta_ma_ve_Chiaros.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_Far_Can_You_Move_the_Lig_Close_Up_I_Ta_ma_ve_Chiaros",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_Far_Can_You_Move_the_Lig_Close_Up_I_Ta_ma_ve_Chiaros.md"
+    },
+    {
+      "source_id": "e90b47b0e1b60876ac7660a64967369f",
+      "title": "Kırmızı Saçlı Genç Kadının Koyu Portresi ve Keman",
+      "slug": "e90b47b0e1b60876ac7660a64967_K_rm_z_Sa_l_Gen_Kad_n_n_Koyu",
+      "category": "portrait_key_fill_rim",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#707070",
+        "#503030",
+        "#FFAE42"
+      ],
+      "file_path": "studies/e90b47b0e1b60876ac7660a64967_K_rm_z_Sa_l_Gen_Kad_n_n_Koyu.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/e90b47b0e1b60876ac7660a64967_K_rm_z_Sa_l_Gen_Kad_n_n_Koyu",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/e90b47b0e1b60876ac7660a64967_K_rm_z_Sa_l_Gen_Kad_n_n_Koyu.md"
+    },
+    {
+      "source_id": "Can_I_grade_better_with_Resolve_20_DaVinci_Resolve_tutorial_zrllDEOC8yE",
+      "title": "DaVinci Resolve 20 Color Grading Tutorial – Chiaroscuro Office Portrait",
+      "slug": "Can_I_grade_better_with_Reso_DaVinci_Resolve_20_Color_Grading",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#101030",
+        "#301010",
+        "#103030"
+      ],
+      "file_path": "studies/Can_I_grade_better_with_Reso_DaVinci_Resolve_20_Color_Grading.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Can_I_grade_better_with_Reso_DaVinci_Resolve_20_Color_Grading",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Can_I_grade_better_with_Reso_DaVinci_Resolve_20_Color_Grading.md"
+    },
+    {
+      "source_id": "Why_Bother_with_a_Hair_Light_b50BUgXwWEc",
+      "title": "Hair Light / Edge Light Ayrımı ve Derinlik Ayrımı",
+      "slug": "Why_Bother_with_a_Hair_Light_Hair_Light_Edge_Light_Ayr_m_v",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#301010",
+        "#503010",
+        "#909090",
+        "#303030"
+      ],
+      "file_path": "studies/Why_Bother_with_a_Hair_Light_Hair_Light_Edge_Light_Ayr_m_v.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Why_Bother_with_a_Hair_Light_Hair_Light_Edge_Light_Ayr_m_v",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Why_Bother_with_a_Hair_Light_Hair_Light_Edge_Light_Ayr_m_v.md"
+    },
+    {
+      "source_id": "DaVinci_Resolve_Secrets_for_a_Cinematic_Look_A_Step-by-Step_Color_Grading_Work_FnBSg6YOFNY",
+      "title": "DaVinci Resolve Cinematic Chiaroscuro Look – Dark Interior Portrait Grade",
+      "slug": "DaVinci_Resolve_Secrets_for_DaVinci_Resolve_Cinematic_Chiaro",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#505050",
+        "#101030",
+        "#301030"
+      ],
+      "file_path": "studies/DaVinci_Resolve_Secrets_for_DaVinci_Resolve_Cinematic_Chiaro.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/DaVinci_Resolve_Secrets_for_DaVinci_Resolve_Cinematic_Chiaro",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/DaVinci_Resolve_Secrets_for_DaVinci_Resolve_Cinematic_Chiaro.md"
+    },
+    {
+      "source_id": "What_s_a_Fill_Light_8_cE_WZ0-g8",
+      "title": "Fill Light Nedir? – Kontrast Dengesi ve Yüz Işıklandırma",
+      "slug": "What_s_a_Fill_Light_8_cE_WZ0_Fill_Light_Nedir_Kontrast_Den",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#D0D010",
+        "#101010",
+        "#F0D050",
+        "#303030",
+        "#909090"
+      ],
+      "file_path": "studies/What_s_a_Fill_Light_8_cE_WZ0_Fill_Light_Nedir_Kontrast_Den.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/What_s_a_Fill_Light_8_cE_WZ0_Fill_Light_Nedir_Kontrast_Den",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/What_s_a_Fill_Light_8_cE_WZ0_Fill_Light_Nedir_Kontrast_Den.md"
+    },
+    {
+      "source_id": "How_To_Grade_Skin_Smooth_-_Pro_Colourist_shows_step_by_step_g4K1NPIA4vY",
+      "title": "Profesyonel Cilt Tonu Düzleştirme ve Sinematik Portre Grading",
+      "slug": "How_To_Grade_Skin_Smooth_P_Profesyonel_Cilt_Tonu_D_zle_tirm",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#705050",
+        "#503030"
+      ],
+      "file_path": "studies/How_To_Grade_Skin_Smooth_P_Profesyonel_Cilt_Tonu_D_zle_tirm.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_To_Grade_Skin_Smooth_P_Profesyonel_Cilt_Tonu_D_zle_tirm",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_To_Grade_Skin_Smooth_P_Profesyonel_Cilt_Tonu_D_zle_tirm.md"
+    },
+    {
+      "source_id": "An_Interview_with_Andrea_Chlebak_COaaxmNgnbw",
+      "title": "Andrea Chlebak Görüşme Sahnesi – Sıcak Odaklı Sessiz Reels Işıklandırma",
+      "slug": "An_Interview_with_Andrea_Chl_Andrea_Chlebak_G_r_me_Sahnesi",
+      "category": "portrait_key_fill_rim",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#505050",
+        "#303030",
+        "#301010",
+        "#503030"
+      ],
+      "file_path": "studies/An_Interview_with_Andrea_Chl_Andrea_Chlebak_G_r_me_Sahnesi.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/An_Interview_with_Andrea_Chl_Andrea_Chlebak_G_r_me_Sahnesi",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/An_Interview_with_Andrea_Chl_Andrea_Chlebak_G_r_me_Sahnesi.md"
+    },
+    {
+      "source_id": "How_to_make_your_photos_look_likeBLADE_RUNNER_2049_in_ADOBE_LIGHTROOM_MzmkOGAez4k",
+      "title": "Blade Runner 2049 Amber Noir Lightroom Look",
+      "slug": "How_to_make_your_photos_look_Blade_Runner_2049_Amber_Noir_Lig",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SILENT_VISUAL_ONLY",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#701010",
+        "#F0B010",
+        "#101030"
+      ],
+      "file_path": "studies/How_to_make_your_photos_look_Blade_Runner_2049_Amber_Noir_Lig.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_make_your_photos_look_Blade_Runner_2049_Amber_Noir_Lig",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_make_your_photos_look_Blade_Runner_2049_Amber_Noir_Lig.md"
+    },
+    {
+      "source_id": "Seeing_Color_In_A_New_Way_That_Adds_Richness_To_Your_Art_And_Removes_Muddiness_bGbTd4_V9ts",
+      "title": "Renk Sıcaklığının Derinliği ve Karanlıkta Zenginlik",
+      "slug": "Seeing_Color_In_A_New_Way_Th_Renk_S_cakl_n_n_Derinli_i_ve_K",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#301010",
+        "#D0D0B0",
+        "#303030",
+        "#303050"
+      ],
+      "file_path": "studies/Seeing_Color_In_A_New_Way_Th_Renk_S_cakl_n_n_Derinli_i_ve_K.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Seeing_Color_In_A_New_Way_Th_Renk_S_cakl_n_n_Derinli_i_ve_K",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Seeing_Color_In_A_New_Way_Th_Renk_S_cakl_n_n_Derinli_i_ve_K.md"
+    },
+    {
+      "source_id": "Revealing_The_Stuff_That_No_One_Shows_eRP2Njd6dlU",
+      "title": "Stüdyo Konuşma ve Concept Art Karanlık Geçişi",
+      "slug": "Revealing_The_Stuff_That_No_St_dyo_Konu_ma_ve_Concept_Art_Ka",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#301010",
+        "#909090",
+        "#503030"
+      ],
+      "file_path": "studies/Revealing_The_Stuff_That_No_St_dyo_Konu_ma_ve_Concept_Art_Ka.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Revealing_The_Stuff_That_No_St_dyo_Konu_ma_ve_Concept_Art_Ka",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Revealing_The_Stuff_That_No_St_dyo_Konu_ma_ve_Concept_Art_Ka.md"
+    },
+    {
+      "source_id": "How_to_make_your_photos_look_like_CYBERPUNK_2077_IzlIQgRw72U",
+      "title": "Cyberpunk 2077 Fotoğraf Işıklı Görsel Dönüşümü",
+      "slug": "How_to_make_your_photos_look_Cyberpunk_2077_Foto_raf_I_kl_G",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SILENT_VISUAL_ONLY",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#101030",
+        "#103030",
+        "#505050"
+      ],
+      "file_path": "studies/How_to_make_your_photos_look_Cyberpunk_2077_Foto_raf_I_kl_G.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_make_your_photos_look_Cyberpunk_2077_Foto_raf_I_kl_G",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_make_your_photos_look_Cyberpunk_2077_Foto_raf_I_kl_G.md"
+    },
+    {
+      "source_id": "Where_the_Camera_Goes_in_a_Bar_Scene_VhO4STWJy-Q",
+      "title": "Bar Sahnesi Kamera Konumlandırma ve Işıklandırma Analizi",
+      "slug": "Where_the_Camera_Goes_in_a_B_Bar_Sahnesi_Kamera_Konumland_rma",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#D0D0D0",
+        "#F0F0F0",
+        "#505050",
+        "#D0D0B0"
+      ],
+      "file_path": "studies/Where_the_Camera_Goes_in_a_B_Bar_Sahnesi_Kamera_Konumland_rma.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Where_the_Camera_Goes_in_a_B_Bar_Sahnesi_Kamera_Konumland_rma",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Where_the_Camera_Goes_in_a_B_Bar_Sahnesi_Kamera_Konumland_rma.md"
+    },
+    {
+      "source_id": "How_to_make_your_photos_look_like_NEO_TOKYO_from_AKIRA_Turned_a_rain_9-Vxb1wSuUM",
+      "title": "Neo Tokyo Akira Rainy Street Grade – Teal-Moonlight Chiaroscuro",
+      "slug": "How_to_make_your_photos_look_Neo_Tokyo_Akira_Rainy_Street_Gra",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SILENT_VISUAL_ONLY",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#103050",
+        "#101030",
+        "#303030",
+        "#105070"
+      ],
+      "file_path": "studies/How_to_make_your_photos_look_Neo_Tokyo_Akira_Rainy_Street_Gra.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_make_your_photos_look_Neo_Tokyo_Akira_Rainy_Street_Gra",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_make_your_photos_look_Neo_Tokyo_Akira_Rainy_Street_Gra.md"
+    },
+    {
+      "source_id": "How_to_make_your_photos_look_like_STARBOY_Edited_with_How_to_edit_pho_iz4-cm1WwjM",
+      "title": "Starboy Fotoğraf Işığı ve Renk Grading Reçetesi",
+      "slug": "How_to_make_your_photos_look_Starboy_Foto_raf_I_ve_Renk_G",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SILENT_VISUAL_ONLY",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#101030",
+        "#303030",
+        "#F0F0F0",
+        "#1010B0"
+      ],
+      "file_path": "studies/How_to_make_your_photos_look_Starboy_Foto_raf_I_ve_Renk_G.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_make_your_photos_look_Starboy_Foto_raf_I_ve_Renk_G",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_make_your_photos_look_Starboy_Foto_raf_I_ve_Renk_G.md"
+    },
+    {
+      "source_id": "How_to_make_images_look_like_GTA_6_VICE_CITY_gtaphotography_gtapc_mBUuF6I9mO0",
+      "title": "GTA 6 Vice City Retro Neon Işıklandırma ve Renk Grading Reçetesi",
+      "slug": "How_to_make_images_look_like_GTA_6_Vice_City_Retro_Neon_I_kl",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SILENT_VISUAL_ONLY",
+      "has_before_after": false,
+      "dominant_palette": [
+        "#303030",
+        "#F0F0F0",
+        "#101010",
+        "#305050",
+        "#505050"
+      ],
+      "file_path": "studies/How_to_make_images_look_like_GTA_6_Vice_City_Retro_Neon_I_kl.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/How_to_make_images_look_like_GTA_6_Vice_City_Retro_Neon_I_kl",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/How_to_make_images_look_like_GTA_6_Vice_City_Retro_Neon_I_kl.md"
+    },
+    {
+      "source_id": "What_is_a_qualifier_LqGF8Bt-Y30",
+      "title": "What_is_a_qualifier_LqGF8Bt-Y30",
+      "slug": "What_is_a_qualifier_LqGF8Bt_What_is_a_qualifier_LqGF8Bt_Y30",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": false,
+      "dominant_palette": [
+        "#303030",
+        "#101010",
+        "#301010",
+        "#101030",
+        "#303010"
+      ],
+      "file_path": "studies/What_is_a_qualifier_LqGF8Bt_What_is_a_qualifier_LqGF8Bt_Y30.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/What_is_a_qualifier_LqGF8Bt_What_is_a_qualifier_LqGF8Bt_Y30",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/What_is_a_qualifier_LqGF8Bt_What_is_a_qualifier_LqGF8Bt_Y30.md"
+    },
+    {
+      "source_id": "You_Asked_I_Answer_-_Lighting_Looks_Unnatural_0tUKRltfOPk",
+      "title": "You_Asked_I_Answer_-_Lighting_Looks_Unnatural_0tUKRltfOPk",
+      "slug": "You_Asked_I_Answer_Lightin_You_Asked_I_Answer_Lighting_Lo",
+      "category": "neon_cyberpunk_practical",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": false,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#505050",
+        "#707070",
+        "#B0B0B0"
+      ],
+      "file_path": "studies/You_Asked_I_Answer_Lightin_You_Asked_I_Answer_Lighting_Lo.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/You_Asked_I_Answer_Lightin_You_Asked_I_Answer_Lighting_Lo",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/You_Asked_I_Answer_Lightin_You_Asked_I_Answer_Lighting_Lo.md"
+    },
+    {
+      "source_id": "8acdb015c9457f931870962566ec42ca",
+      "title": "Teal-Moonlight Coastal Cliffs – High Contrast Chiaroscuro Landscape",
+      "slug": "8acdb015c9457f931870962566ec_Teal_Moonlight_Coastal_Cliffs",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#70D0F0",
+        "#90F0F0",
+        "#103030",
+        "#B0F0F0",
+        "#509090"
+      ],
+      "file_path": "studies/8acdb015c9457f931870962566ec_Teal_Moonlight_Coastal_Cliffs.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/8acdb015c9457f931870962566ec_Teal_Moonlight_Coastal_Cliffs",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/8acdb015c9457f931870962566ec_Teal_Moonlight_Coastal_Cliffs.md"
+    },
+    {
+      "source_id": "Softness_of_light_Cinematic_Lighting_Guide_ISYdS45fHts",
+      "title": "Softness of Light: Cinematic Lighting Guide",
+      "slug": "Softness_of_light_Cinematic_Softness_of_Light_Cinematic_Lig",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303030",
+        "#301010",
+        "#303010",
+        "#503010"
+      ],
+      "file_path": "studies/Softness_of_light_Cinematic_Softness_of_Light_Cinematic_Lig.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/Softness_of_light_Cinematic_Softness_of_Light_Cinematic_Lig",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/Softness_of_light_Cinematic_Softness_of_Light_Cinematic_Lig.md"
+    },
+    {
+      "source_id": "2ed9b4042956e9901c9957192ab8c7d6",
+      "title": "Dev Kuş Kafalı Mekanik Kollar ve Çocuklar - Hayalperest Sinematik Sahne",
+      "slug": "2ed9b4042956e9901c9957192ab8_Dev_Ku_Kafal_Mekanik_Kollar_ve",
+      "category": "cinematic_mood",
+      "media_type": "image",
+      "analysis_mode": "STATIC_IMAGE",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#90B0B0",
+        "#7090B0",
+        "#305050",
+        "#507070",
+        "#D0D050"
+      ],
+      "file_path": "studies/2ed9b4042956e9901c9957192ab8_Dev_Ku_Kafal_Mekanik_Kollar_ve.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/2ed9b4042956e9901c9957192ab8_Dev_Ku_Kafal_Mekanik_Kollar_ve",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/2ed9b4042956e9901c9957192ab8_Dev_Ku_Kafal_Mekanik_Kollar_ve.md"
+    },
+    {
+      "source_id": "The_Key_to_Creating_Realistic_Lighting_in_Film_RPQvE_CuKSw",
+      "title": "Gerçekçi Film Işıklandırma: Ana Işık, Dolgu ve Kenar Ayrımı",
+      "slug": "The_Key_to_Creating_Realisti_Ger_ek_i_Film_I_kland_rma_Ana",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#303010",
+        "#301010",
+        "#F0F0F0",
+        "#503030"
+      ],
+      "file_path": "studies/The_Key_to_Creating_Realisti_Ger_ek_i_Film_I_kland_rma_Ana.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Key_to_Creating_Realisti_Ger_ek_i_Film_I_kland_rma_Ana",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Key_to_Creating_Realisti_Ger_ek_i_Film_I_kland_rma_Ana.md"
+    },
+    {
+      "source_id": "The_Cinematic_Lighting_Setup_Every_Food_Creator_Needs_PKkULOeYUrM",
+      "title": "Food Creator Cinematic Lighting: Shadow-Side Key, Separate Background, Negative Fill",
+      "slug": "The_Cinematic_Lighting_Setup_Food_Creator_Cinematic_Lighting",
+      "category": "cinematic_mood",
+      "media_type": "video",
+      "analysis_mode": "SPOKEN_PLUS_VISUAL",
+      "has_before_after": true,
+      "dominant_palette": [
+        "#101010",
+        "#B09070",
+        "#707070",
+        "#B09090",
+        "#101030"
+      ],
+      "file_path": "studies/The_Cinematic_Lighting_Setup_Food_Creator_Cinematic_Lighting.md",
+      "url": "https://emirkankirman2-arch.github.io/cinematic-lighting-vault/studies/The_Cinematic_Lighting_Setup_Food_Creator_Cinematic_Lighting",
+      "raw_url": "https://raw.githubusercontent.com/emirkankirman2-arch/cinematic-lighting-vault/main/studies/The_Cinematic_Lighting_Setup_Food_Creator_Cinematic_Lighting.md"
+    }
+  ]
+}

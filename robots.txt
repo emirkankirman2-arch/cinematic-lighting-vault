@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emirkankirman2-arch.github.io/cinematic-lighting-vault/sitemap.xml
